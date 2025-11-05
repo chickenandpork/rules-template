@@ -11,8 +11,22 @@
   ],
   "packageRules": [
     {
-      "matchFiles": ["MODULE.bazel"],
-      "enabled": false
+      "enabled": true,
+      "groupName": "Bazel module updates",
+      "matchFileNames": [
+        "**/MODULE.bazel"
+      ],
+      "matchManagers": [
+        "bazel",
+        "bazel-module"
+      ]
+    },
+    {
+      "automerge": true,
+      "matchUpdateTypes": [
+        "patch",
+        "minor"
+      ]
     }
   ]
 }

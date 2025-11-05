@@ -42,6 +42,10 @@ repos:
     rev: v3.1.0
     hooks:
       - id: prettier
+        args: [
+          '--ignore-path', '.github/.prettierignore',
+          '--ignore-path', '.gitignore',
+        ]
   - repo: https://github.com/google/yamlfmt
     rev: v0.14.0
     hooks:
@@ -54,3 +58,6 @@ repos:
     rev: v1.38.1
     hooks:
       - id: typos
+        args: [
+          '--config', '.github/.typos.toml',
+        ]
